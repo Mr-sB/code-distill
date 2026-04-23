@@ -1,0 +1,7 @@
+{
+  "name": "code-distill",
+  "version": "1.0.0",
+  "description": "Deep codebase distillation into .distill/ knowledge base for AI cold-start context.",
+  "license": "MIT",
+  "keywords": ["distill", "codebase-analysis", "knowledge-base", "cold-start"]
+}

@@ -1,0 +1,6 @@
+# Distillation output
+.distill/
+.distill.bak/
+
+# Claude Code local config
+.claude/
