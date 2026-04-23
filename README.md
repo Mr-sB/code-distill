@@ -43,13 +43,13 @@ Domains emerge from the codebase itself — not a fixed template. Example mappin
 ### As a Claude Code plugin
 
 ```bash
-git clone https://github.com/[your-org]/code-distill.git ~/.claude/plugins/code-distill
+git clone https://github.com/Mr-sB/code-distill.git ~/.claude/plugins/code-distill
 ```
 
 ### Personal skill (manual)
 
 ```bash
-git clone https://github.com/[your-org]/code-distill.git /tmp/code-distill
+git clone https://github.com/Mr-sB/code-distill.git /tmp/code-distill
 
 # Copy skill
 cp -r /tmp/code-distill/skills/code-distill ~/.claude/skills/
